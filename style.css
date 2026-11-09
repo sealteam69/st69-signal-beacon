@@ -41,8 +41,8 @@
   --header-height: 68px;
   --footer-height: 53px;
   --patch-stage-size: min(440px, 77vw);
-  --patch-brightness: 0.85;
-  --patch-hover-brightness: 1.05;
+  --patch-brightness: 0.71;
+  --patch-hover-brightness: 0.93;
   --chart-speed: 200s;
   --edge-gutter: 5vw;
   --signal-copy-gap: 12px;
