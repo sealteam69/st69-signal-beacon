@@ -26,6 +26,7 @@
   --line: #bea46c30;
   --green: #35cc7b;
   --lipstick: #dc5265;
+  --bums-on-seats: #a18b59;
 
   /* Typography — these are the main controls to tinker with. */
   --title-size: 1.8725rem;
@@ -122,8 +123,11 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 1px solid 
 .north { top: -20px; font-size: var(--north-coordinate-size); }
 .west { left: -28px; }
 .east { right: -24px; }
-.figure { font-size: .5rem; letter-spacing: .18em; color: var(--gold); margin: 4px 0 18px; }
-.figure > span { margin: 0 10px; color: #7c765e; }
+.figure { font-size: .5rem; letter-spacing: .18em; color: var(--bums-on-seats); margin: 4px 0 18px; }
+.figure .figure-separator {
+  margin: 0 10px;
+  color: var(--bums-on-seats);
+}
 
 /* 5. Rolling celestial title + lipstick sticker ----------------------- */
 .headline { display: flex; align-items: baseline; gap: .55em; font-size: var(--title-size); font-weight: 400; letter-spacing: var(--title-tracking); line-height: 1.4; margin: 12px 0 0; white-space: nowrap; }
@@ -274,7 +278,7 @@ form button { background: none; border: 0; color: var(--gold); font-size: 21px; 
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 12px 24px;
-  padding-block: 18px;
+  padding-block: 14px;
   line-height: 1.8;
 }
 .footer-channel { color: var(--gold); }
@@ -302,16 +306,10 @@ form button { background: none; border: 0; color: var(--gold); font-size: 21px; 
 
 .footer-socials svg {
   display: block;
-  width: 11.5px;
-  height: 11.5px;
+  width: 10px;
+  height: 10px;
 }
 
-@media (min-width: 601px) {
-  .footer-socials svg {
-    width: 10.5px;
-    height: 10.5px;
-  }
-}
 
 .footer-socials a[aria-label="Instagram"] svg {
   transform: scale(1.15);
